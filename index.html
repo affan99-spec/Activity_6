@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name ="author" content="Affan Malik">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: url('photo.png') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        header h1 {
+            font-size: 45px;
+            backdrop-filter: brightness(60%);
+            padding: 20px;
+        }
+
+        nav {
+            background: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        /* Gallery Grid */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Booking Form */
+        form {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: black;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        footer {
+            background: black;
+            padding: 15px;
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Affan Malik Photography</h1>
+</header>
+
+<nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About Me</a>
+    <a href="#booking">Book a Session</a>
+</nav>
+
+<!-- Portfolio Section -->
+<div class="section" id="portfolio">
+    <h2>Photography Categories</h2>
+    <p>Explore my best captures across different genres.</p>
+
+    <div class="gallery">
+        <img src="nature.jpeg" alt="Nature Photography" style="width: 300px;">
+        <img src="portrait.jpeg" alt="Portrait Photography" style="width: 300px;">
+        <img src="wedding.jpeg" alt="Wedding Photography" style="width: 300px;">
+        <img src="fashion.jpeg" alt="Fashion Photography" style="width: 300px;">
+        <img src="travel.jpeg" alt="Travel Photography" style="width: 300px;">
+        <img src="street.jpeg" alt="Street Photography" style="width: 300px;">
+    </div>
+</div>
+
+<!-- About Section -->
+<div class="section" id="about">
+    <h2>About Me</h2>
+    <p style="max-width: 700px; margin: auto; font-size: 18px;">
+        Hello! I'm <strong>Affan Malik</strong>, a passionate photographer with 7+ years of experience 
+        in capturing real emotions, nature's beauty, wedding moments, and creative portraits.
+        I believe every picture tells a story—and I'm here to tell yours.
+    </p>
+</div>
+
+<!-- Booking Section -->
+<div class="section" id="booking">
+    <h2>Book a Photography Session</h2>
+    <p>Fill the form below to book your session:</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Phone Number" required>
+
+        <select required>
+            <option value="">Select Category</option>
+            <option>Portrait Shoot</option>
+            <option>Wedding Photography</option>
+            <option>Nature / Travel</option>
+            <option>Fashion Photography</option>
+            <option>Event Shoot</option>
+        </select>
+
+        <textarea rows="4" placeholder="Additional Message (optional)"></textarea>
+        <button type="submit">Submit Booking Request</button>
+    </form>
+</div>
+
+<footer>
+    © 2025 Affan Malik Photography | All Rights Reserved
+</footer>
+
+</body>
+</html>
